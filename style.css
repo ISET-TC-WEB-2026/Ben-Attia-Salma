@@ -1,0 +1,131 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #55464b;
+    background-color: #fff9f6;
+    margin: 0;
+    padding: 20px 40px;
+}
+header {
+    text-align: center;
+    background-color: #fce4ec;
+    padding: 20px;
+    border-radius: 10px;
+}
+header img {
+    display: block;
+    margin: 0 auto;
+}
+header h1 {
+    color: #a65d78;
+    text-align: center;
+    text-transform: none;
+    letter-spacing: normal;
+    margin: 15px 0;
+    padding: 0;
+    border: none;
+    background: none;
+}
+header p {
+    width: auto;
+    margin: 10px 0;
+    padding: 0;
+    background: none;
+    border: none;
+    font-size: 16px;
+    text-align: center;
+}
+nav {
+    margin-top: 15px;
+}
+nav a {
+    color: #8e5269;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #d17b9c;
+}
+h1 {
+    color: #a65d78;
+}
+h2 {
+    color: #a65d78;
+    text-align: center;
+    font-size: 25px;
+    margin: 35px 0 20px;
+    padding: 10px;
+    background-color: #fceaf0;
+    border-radius: 8px;
+}
+h3 {
+    color: #a65d78;
+    text-align: center;
+}
+p {
+    width: 75%;
+    margin: 15px auto;
+    padding: 12px 18px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+#tab {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+#tab th {
+    background-color: #e8b8c9;
+    color: #694252;
+    padding: 12px;
+    text-align: center;
+}
+#tab td {
+    padding: 10px;
+    background-color: #ffffff;
+    text-align: center;
+    border: 1px solid #f2d5df;
+    vertical-align: middle;
+}
+#tab img {
+    width: 100px;
+    height: 80px;
+    border: 2px solid #f2d5df;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+figure {
+    text-align: center;
+}
+figcaption {
+    font-weight: bold;
+    font-variant: small-caps;
+    color: #8e5269;
+}
+a {
+    color: #a65d78;
+}
+a:hover {
+    color: #d17b9c;
+}
+footer {
+    text-align: center;
+    background-color: #fce4ec;
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+footer p {
+    background: none;
+    border: none;
+    width: auto;
+    text-align: center;
+    margin: 0;
+}

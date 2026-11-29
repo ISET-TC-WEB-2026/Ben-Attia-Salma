@@ -1,0 +1,150 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #4a4a4a;
+}
+header {
+    text-align: center;
+    background-color: #fce4ec;
+    padding: 20px;
+}
+header h1 {
+    color: #a65d78;
+}
+header p {
+    color: #76515f;
+}
+nav {
+    margin-top: 15px;
+}
+nav a {
+    text-decoration: none;
+    color: #8e5269;
+    margin: 0 15px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #d17b9c;
+}
+h2{
+    color: #ff1493;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2em;
+    text-align: center;
+    text-transform: uppercase;
+}
+h3{
+    color: #008080;
+    font-size: 1.2em;
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 5px;
+}
+img{
+    background-color: #ffffff;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 3px solid #ff9ab2;
+    border-style: solid;
+    padding: 5px;
+}
+p{
+    font-size: 1em;
+    line-height: 1.5;
+    text-align: justify;
+}
+ul{
+    list-style-type: circle;
+    list-style-position: inside;
+    color: #333333;
+}
+input{
+    width: 60px;
+    height: 25px;
+    border: 1px solid #008080;
+    text-align: center;
+}
+button{
+    background-color: rgba(255, 154, 178, 0.8);
+    color: #000000;
+    font-weight: bold;
+    border: 2px solid #ff1493;
+    border-style: outset;
+    padding: 10px 20px;
+}
+a{
+    color: #0000ff;
+}
+footer{
+    text-align: center;
+    font-size: 0.9em;
+    color: #696969;
+    margin-top: 20px;
+    border-top: 1px solid #cccccc;
+}
+#ajouter-panier {
+    transition: transform 0.2s;
+}
+#ajouter-panier:hover {
+    transform: scale(1.08);
+}
+#ajouter-panier:active {
+    transform: scale(1.12);
+}
+.boutons-panier {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+.boutons-panier button {
+    cursor: pointer;
+}
+header {
+    text-align: center;
+    background-color: #fce4ec;
+    padding: 20px;
+    border-bottom: none;
+}
+header img {
+    display: block;
+    margin: 0 auto;
+}
+header h1 {
+    color: #a65d78;
+    text-align: center;
+    text-transform: none;
+    letter-spacing: normal;
+    margin: 15px 0;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+}
+header p {
+    width: auto;
+    margin: 10px 0;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    color: #76515f;
+}
+header nav {
+    margin-top: 15px;
+}
+header nav a {
+    text-decoration: none;
+    color: #8e5269;
+    margin: 0 15px;
+    font-weight: bold;
+}
+header nav a:hover {
+    color: #d17b9c;
+}
+#consulter-panier:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/link.jpg">
+    <link rel="stylesheet" href="style_art.css">
+    <link rel="stylesheet" href="panier.css">
+    <title>Mon panier - BabyCare</title>
+</head>
+<body>
+    <header>
+        <img src="images/Logo.png" width="200" alt="Logo BabyCare">
+        <h1>BabyCare</h1>
+        <p>Le soin et la douceur pour votre bébé</p>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="produits.html">Catalogue</a>
+            <a href="panier.html">Panier</a>
+        </nav>
+    </header>
+    <hr>
+    <main class="conteneur-panier">
+        <h2>Mon panier</h2>
+        <p class="introduction-panier">Retrouvez ici les produits que vous avez sélectionnés pour votre bébé.</p>
+        <p class="remarque-quantite">
+            Remarque : Vous pouvez modifier la quantité de chaque produit selon vos besoins.
+            La quantité doit être supérieure ou égale à 1 (la valeur 0 n'est pas autorisée).
+        </p>
+        <div id="message-panier"></div>
+        <table id="table-panier">
+            <thead>
+                <tr>
+                    <th>Produit</th>
+                    <th>Prix unitaire</th>
+                    <th>Quantité</th>
+                    <th>Sous-total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="contenu-panier"></tbody>
+        </table>
+        <section id="resume-panier">
+            <p class="total-panier">
+                Total :
+                <strong id="total-panier">0.000 DT</strong>
+            </p>
+            <div class="actions-panier">
+                <a href="produits.html" class="bouton-secondaire">Continuer mes achats</a>
+                <button type="button" id="confirmer-commande">Confirmer ma commande</button>
+            </div>
+        </section>
+        <p>
+            <a href="index.html">Retour à la page d'accueil</a>
+        </p>
+    </main>
+    <hr>
+    <footer>
+        <p>@ 2026 BabyCare - Tous droits réservés</p>
+    </footer>
+    <script src="panier.js"></script>
+</body>
+</html>
